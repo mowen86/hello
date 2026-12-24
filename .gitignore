@@ -1,0 +1,6 @@
+输出/
+__pycache__/
+*.pyc
+.DS_Store
+build/
+*.xcuserstate

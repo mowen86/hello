@@ -1,0 +1,8 @@
+# iOS / iPadOS 平台打包配置（忆芊播放器 · 方案三）
+# 编译 IPA 需 macOS + Xcode；当前 Windows 环境仅提供工程模板与配置
+app_name: 忆芊
+bundle_id: com.yiqian.player
+org: com.yiqian
+project_name: YiQianPlayer
+version: 1.0.0
+deployment_target: 13.0

@@ -1,0 +1,286 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C09923EBEF72B3E1FCAFFD8E /* YiQianPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047F5885610E817C69E94567 /* YiQianPlayerApp.swift */; };
+		6C2D85BAAC5F8CCAD14BF4E5 /* AudioFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F05197E12E748C222F5A9EE /* AudioFormat.swift */; };
+		6E597A977EDDABE0C385E5B8 /* Lyrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 716D3E0673A6E7AFF9104AC5 /* Lyrics.swift */; };
+		CBB1ECDB5A49051488E48E7C /* Equalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2502671EFDB96BE9151A7180 /* Equalizer.swift */; };
+		A2FD280EEEFB25CDD1BBCECD /* Spectrum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD87C64F0C1DA30A2017E65 /* Spectrum.swift */; };
+		F22A3938F4AE65C08071F25A /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FE0A02A0CB6D2ADFCC994F5 /* Track.swift */; };
+		6FB14667E1AD31A05A49D320 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D378D41B80EB49F6EF5FEB24 /* AudioEngine.swift */; };
+		651BDEAD23A0DA4D94E60D22 /* PlayerStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD2673A653169ADC6CBDB12 /* PlayerStore.swift */; };
+		01B9323AD055BC8E87FB5347 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1814598D4D4263D895FDC3F3 /* ContentView.swift */; };
+		CEC6015BD27A3FA0C422572D /* qianqianquege.flac in Resources */ = {isa = PBXBuildFile; fileRef = DCEC7AC327B2F9403BC8CA68 /* qianqianquege.flac */; };
+		12A6AA0722424FCF6F6875F3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2E1AF8BC18ECCA27DA3A7417 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		047F5885610E817C69E94567 /* YiQianPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "YiQianPlayerApp.swift"; sourceTree = "<group>"; };
+		5F05197E12E748C222F5A9EE /* AudioFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/AudioFormat.swift"; sourceTree = "<group>"; };
+		716D3E0673A6E7AFF9104AC5 /* Lyrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/Lyrics.swift"; sourceTree = "<group>"; };
+		2502671EFDB96BE9151A7180 /* Equalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/Equalizer.swift"; sourceTree = "<group>"; };
+		2FD87C64F0C1DA30A2017E65 /* Spectrum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/Spectrum.swift"; sourceTree = "<group>"; };
+		7FE0A02A0CB6D2ADFCC994F5 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/Track.swift"; sourceTree = "<group>"; };
+		D378D41B80EB49F6EF5FEB24 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/AudioEngine.swift"; sourceTree = "<group>"; };
+		FDD2673A653169ADC6CBDB12 /* PlayerStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/PlayerStore.swift"; sourceTree = "<group>"; };
+		1814598D4D4263D895FDC3F3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "../Shared/ContentView.swift"; sourceTree = "<group>"; };
+		DCEC7AC327B2F9403BC8CA68 /* qianqianquege.flac */ = {isa = PBXFileReference; lastKnownFileType = file; path = qianqianquege.flac; sourceTree = "<group>"; };
+		2E1AF8BC18ECCA27DA3A7417 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9644F1037FE1355C1879F215 /* YiQianPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YiQianPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		837E5EBA0103FD2A5B5FC282 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3549E9A70C611E23BE98802A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F958D573716A29C449DDB02E = {
+			isa = PBXGroup;
+			children = (
+				C52CDEC9B14443E1932F5EC4 /* macOS */,
+				B06979E8296BF4037D26EB5B /* Shared */,
+				F56B35D9134732C3AFB1CDB0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C52CDEC9B14443E1932F5EC4 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				047F5885610E817C69E94567 /* YiQianPlayerApp.swift */,
+				837E5EBA0103FD2A5B5FC282 /* Info.plist */,
+				2E1AF8BC18ECCA27DA3A7417 /* Assets.xcassets */,
+				DCEC7AC327B2F9403BC8CA68 /* qianqianquege.flac */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		B06979E8296BF4037D26EB5B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5F05197E12E748C222F5A9EE /* AudioFormat.swift */,
+				716D3E0673A6E7AFF9104AC5 /* Lyrics.swift */,
+				2502671EFDB96BE9151A7180 /* Equalizer.swift */,
+				2FD87C64F0C1DA30A2017E65 /* Spectrum.swift */,
+				7FE0A02A0CB6D2ADFCC994F5 /* Track.swift */,
+				D378D41B80EB49F6EF5FEB24 /* AudioEngine.swift */,
+				FDD2673A653169ADC6CBDB12 /* PlayerStore.swift */,
+				1814598D4D4263D895FDC3F3 /* ContentView.swift */,
+			);
+			path = ../Shared;
+			sourceTree = "<group>";
+		};
+		F56B35D9134732C3AFB1CDB0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9644F1037FE1355C1879F215 /* YiQianPlayer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CEDB6AC385B4D8C923306A6B /* YiQianPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBB9228C8D7FAEFB52F46397 /* Build configuration list for PBXNativeTarget "YiQianPlayer" */;
+			buildPhases = (
+				77CDC79B57370006F39E1D0D /* Sources */,
+				3549E9A70C611E23BE98802A /* Frameworks */,
+				897C37E78B264257F9DA7312 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YiQianPlayer;
+			productName = YiQianPlayer;
+			productReference = 9644F1037FE1355C1879F215 /* YiQianPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B03F0CF9AE6B4273831B41E0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					CEDB6AC385B4D8C923306A6B = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 47842B559C9533FE7272583F /* Build configuration list for PBXProject "YiQianPlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = F958D573716A29C449DDB02E;
+			productRefGroup = F56B35D9134732C3AFB1CDB0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CEDB6AC385B4D8C923306A6B /* YiQianPlayer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		897C37E78B264257F9DA7312 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12A6AA0722424FCF6F6875F3 /* Assets.xcassets in Resources */,
+				CEC6015BD27A3FA0C422572D /* qianqianquege.flac in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		77CDC79B57370006F39E1D0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C09923EBEF72B3E1FCAFFD8E /* YiQianPlayerApp.swift in Sources */,
+				6C2D85BAAC5F8CCAD14BF4E5 /* AudioFormat.swift in Sources */,
+				6E597A977EDDABE0C385E5B8 /* Lyrics.swift in Sources */,
+				CBB1ECDB5A49051488E48E7C /* Equalizer.swift in Sources */,
+				A2FD280EEEFB25CDD1BBCECD /* Spectrum.swift in Sources */,
+				F22A3938F4AE65C08071F25A /* Track.swift in Sources */,
+				6FB14667E1AD31A05A49D320 /* AudioEngine.swift in Sources */,
+				651BDEAD23A0DA4D94E60D22 /* PlayerStore.swift in Sources */,
+				01B9323AD055BC8E87FB5347 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C4ADE576B3A57839B1C5AC34 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3E6B31982B05A020B150F433 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		80EE05004898C27F6A37BCE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yiqian.player.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				LS_MINIMUM_SYSTEM_VERSION = 12.0;
+				COMBINE_HIDPI_IMAGES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Debug;
+		};
+		F5F4BAB5EB95C0ACF0537258 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = macOS/Info.plist;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yiqian.player.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				LS_MINIMUM_SYSTEM_VERSION = 12.0;
+				COMBINE_HIDPI_IMAGES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		47842B559C9533FE7272583F /* Build configuration list for PBXProject "YiQianPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4ADE576B3A57839B1C5AC34 /* Debug */,
+				3E6B31982B05A020B150F433 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DBB9228C8D7FAEFB52F46397 /* Build configuration list for PBXNativeTarget "YiQianPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80EE05004898C27F6A37BCE4 /* Debug */,
+				F5F4BAB5EB95C0ACF0537258 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B03F0CF9AE6B4273831B41E0 /* Project object */;
+}
