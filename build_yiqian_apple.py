@@ -300,7 +300,7 @@ def pbxproj(platform: str, swift_files: list[str]) -> str:
 \t\t\t\tCODE_SIGN_STYLE = Automatic;
 \t\t\t\tCURRENT_PROJECT_VERSION = 1;
 \t\t\t\tGENERATE_INFOPLIST_FILE = NO;
-\t\t\t\tINFOPLIST_FILE = {platform}/Info.plist;
+\t\t\t\tINFOPLIST_FILE = Info.plist;
 \t\t\t\tMARKETING_VERSION = 1.0.0;
 \t\t\t\tPRODUCT_BUNDLE_IDENTIFIER = {bundle_id};
 \t\t\t\tPRODUCT_NAME = "$(TARGET_NAME)";
@@ -316,7 +316,7 @@ def pbxproj(platform: str, swift_files: list[str]) -> str:
 \t\t\t\tCODE_SIGN_STYLE = Automatic;
 \t\t\t\tCURRENT_PROJECT_VERSION = 1;
 \t\t\t\tGENERATE_INFOPLIST_FILE = NO;
-\t\t\t\tINFOPLIST_FILE = {platform}/Info.plist;
+\t\t\t\tINFOPLIST_FILE = Info.plist;
 \t\t\t\tMARKETING_VERSION = 1.0.0;
 \t\t\t\tPRODUCT_BUNDLE_IDENTIFIER = {bundle_id};
 \t\t\t\tPRODUCT_NAME = "$(TARGET_NAME)";
