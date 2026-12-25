@@ -1,1 +1,142 @@
-aW1wb3J0IEZvdW5kYXRpb24KCi8vLyA0MCDmrrXlr7nmlbDpopHmrrXlrp7ml7bpopHosLHvvJpIYW5uIOeqlyArIOWfuiAyIEZGVO+8jOi+k+WFpeS4uuWunumZheaSreaUvui+k+WHuueahOWNleWjsOmBkyBQQ03jgIIKLy8vIOaaguWBnOaIluaXoOecn+WuniBQQ00g5pe2IGxldmVsIOW9kumbtu+8jOS4jeS9v+eUqOekuuaEj+azouW9ouOAggpwdWJsaWMgZmluYWwgY2xhc3MgU3BlY3RydW1BbmFseXplciB7CiAgICBwdWJsaWMgc3RhdGljIGxldCBiYW5kcyA9IDQwCiAgICBwcml2YXRlIHN0YXRpYyBsZXQgbWluRnJlcTogRmxvYXQgPSA0MAogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IG1heEZyZXE6IEZsb2F0ID0gMTYwMDAKICAgIHByaXZhdGUgc3RhdGljIGxldCBmbG9vckRiOiBGbG9hdCA9IC02MAogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IGFtcFNjYWxlOiBGbG9hdCA9IDMuMjY2CgogICAgcHJpdmF0ZSBsZXQgYmxvY2tTaXplOiBJbnQKICAgIHByaXZhdGUgbGV0IHNhbXBsZVJhdGU6IEZsb2F0CiAgICBwcml2YXRlIGxldCB3aW5kb3c6IFtGbG9hdF0KICAgIHByaXZhdGUgbGV0IGJhbmRTdGFydDogW0ludF0KICAgIHByaXZhdGUgbGV0IGJhbmRFbmQ6IFtJbnRdCiAgICBwcml2YXRlIHZhciBhY2M6IFtGbG9hdF0KICAgIHByaXZhdGUgdmFyIGFjY1BvcyA9IDAKICAgIHByaXZhdGUgdmFyIGxldmVsczogW0Zsb2F0XQoKICAgIHB1YmxpYyBpbml0KHNhbXBsZVJhdGU6IEludCwgYmxvY2tTaXplOiBJbnQgPSAxMDI0KSB7CiAgICAgICAgc2VsZi5zYW1wbGVSYXRlID0gRmxvYXQobWF4KDgwMDAsIHNhbXBsZVJhdGUpKQogICAgICAgIHZhciBuID0gNjQKICAgICAgICB3aGlsZSBuIDwgYmxvY2tTaXplIHsgbiA8PD0gMSB9CiAgICAgICAgc2VsZi5ibG9ja1NpemUgPSBuCiAgICAgICAgdmFyIGhhbm4gPSBbRmxvYXRdKHJlcGVhdGluZzogMCwgY291bnQ6IG4pCiAgICAgICAgbGV0IGRlbm9tID0gRmxvYXQobiAtIDEpCiAgICAgICAgZm9yIGkgaW4gMC4uPG4gewogICAgICAgICAgICBsZXQgcGhhc2UgPSAyICogRmxvYXQucGkgKiBGbG9hdChpKSAvIGRlbm9tCiAgICAgICAgICAgIGhhbm5baV0gPSAwLjUgLSAwLjUgKiBjb3MocGhhc2UpCiAgICAgICAgfQogICAgICAgIHNlbGYud2luZG93ID0gaGFubgogICAgICAgIHNlbGYuYWNjID0gQXJyYXkocmVwZWF0aW5nOiAwLCBjb3VudDogbikKICAgICAgICBzZWxmLmxldmVscyA9IEFycmF5KHJlcGVhdGluZzogMCwgY291bnQ6IFNwZWN0cnVtQW5hbHl6ZXIuYmFuZHMpCiAgICAgICAgdmFyIHN0YXJ0cyA9IFtJbnRdKHJlcGVhdGluZzogMSwgY291bnQ6IFNwZWN0cnVtQW5hbHl6ZXIuYmFuZHMpCiAgICAgICAgdmFyIGVuZHMgPSBbSW50XShyZXBlYXRpbmc6IDEsIGNvdW50OiBTcGVjdHJ1bUFuYWx5emVyLmJhbmRzKQogICAgICAgIGxldCBsbyA9IFNwZWN0cnVtQW5hbHl6ZXIubWluRnJlcQogICAgICAgIGxldCBoaSA9IG1pbihTcGVjdHJ1bUFuYWx5emVyLm1heEZyZXEsIHNlbGYuc2FtcGxlUmF0ZSAqIDAuNDUpCiAgICAgICAgZm9yIGsgaW4gMC4uPFNwZWN0cnVtQW5hbHl6ZXIuYmFuZHMgewogICAgICAgICAgICBsZXQgZjAgPSBsbyAqIHBvd2YoaGkgLyBsbywgRmxvYXQoaykgLyBGbG9hdChTcGVjdHJ1bUFuYWx5emVyLmJhbmRzKSkKICAgICAgICAgICAgbGV0IGYxID0gbG8gKiBwb3dmKGhpIC8gbG8sIEZsb2F0KGsgKyAxKSAvIEZsb2F0KFNwZWN0cnVtQW5hbHl6ZXIuYmFuZHMpKQogICAgICAgICAgICBsZXQgYjAgPSBtYXgoMSwgSW50KGNlaWwoZjAgKiBGbG9hdChuKSAvIHNlbGYuc2FtcGxlUmF0ZSkpKQogICAgICAgICAgICBsZXQgYjEgPSBtaW4obiAvIDIsIG1heChiMCwgSW50KGZsb29yKGYxICogRmxvYXQobikgLyBzZWxmLnNhbXBsZVJhdGUpKSkpCiAgICAgICAgICAgIHN0YXJ0c1trXSA9IG1pbihiMCwgbiAvIDIpCiAgICAgICAgICAgIGVuZHNba10gPSBiMQogICAgICAgIH0KICAgICAgICBzZWxmLmJhbmRTdGFydCA9IHN0YXJ0cwogICAgICAgIHNlbGYuYmFuZEVuZCA9IGVuZHMKICAgIH0KCiAgICBwdWJsaWMgZnVuYyByZXNldCgpIHsKICAgICAgICBhY2MgPSBBcnJheShyZXBlYXRpbmc6IDAsIGNvdW50OiBibG9ja1NpemUpCiAgICAgICAgbGV2ZWxzID0gQXJyYXkocmVwZWF0aW5nOiAwLCBjb3VudDogU3BlY3RydW1BbmFseXplci5iYW5kcykKICAgICAgICBhY2NQb3MgPSAwCiAgICB9CgogICAgQGRpc2NhcmRhYmxlUmVzdWx0CiAgICBwdWJsaWMgZnVuYyBmZWVkKF8gbW9ubzogW0Zsb2F0XSkgLT4gQm9vbCB7CiAgICAgICAgdmFyIHByb2R1Y2VkID0gZmFsc2UKICAgICAgICB2YXIgaSA9IDAKICAgICAgICB3aGlsZSBpIDwgbW9uby5jb3VudCB7CiAgICAgICAgICAgIGxldCBuID0gbWluKG1vbm8uY291bnQgLSBpLCBibG9ja1NpemUgLSBhY2NQb3MpCiAgICAgICAgICAgIGZvciBqIGluIDAuLjxuIHsgYWNjW2FjY1BvcyArIGpdID0gbW9ub1tpICsgal0gfQogICAgICAgICAgICBhY2NQb3MgKz0gbgogICAgICAgICAgICBpICs9IG4KICAgICAgICAgICAgaWYgYWNjUG9zID09IGJsb2NrU2l6ZSB7CiAgICAgICAgICAgICAgICBhbmFseXplKCkKICAgICAgICAgICAgICAgIGFjY1BvcyA9IDAKICAgICAgICAgICAgICAgIHByb2R1Y2VkID0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBwcm9kdWNlZAogICAgfQoKICAgIHB1YmxpYyBmdW5jIGJhbmRzKCkgLT4gW0Zsb2F0XSB7IGxldmVscyB9CgogICAgcHJpdmF0ZSBmdW5jIGFuYWx5emUoKSB7CiAgICAgICAgbGV0IG4gPSBibG9ja1NpemUKICAgICAgICB2YXIgcmUgPSBbRmxvYXRdKHJlcGVhdGluZzogMCwgY291bnQ6IG4pCiAgICAgICAgdmFyIGltID0gW0Zsb2F0XShyZXBlYXRpbmc6IDAsIGNvdW50OiBuKQogICAgICAgIGZvciBpIGluIDAuLjxuIHsKICAgICAgICAgICAgdmFyIHIgPSAwCiAgICAgICAgICAgIHZhciB2ID0gaQogICAgICAgICAgICBmb3IgXyBpbiAwLi48KEludChsb2cyKERvdWJsZShuKSkpKSB7CiAgICAgICAgICAgICAgICByID0gKHIgPDwgMSkgfCAodiAmIDEpCiAgICAgICAgICAgICAgICB2ID4+PSAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVbcl0gPSBhY2NbaV0gKiB3aW5kb3dbaV0KICAgICAgICB9CiAgICAgICAgdmFyIGxlbiA9IDIKICAgICAgICB3aGlsZSBsZW4gPD0gbiB7CiAgICAgICAgICAgIGxldCBoYWxmID0gbGVuID4+IDEKICAgICAgICAgICAgbGV0IHN0ZXAgPSBuIC8gbGVuCiAgICAgICAgICAgIGZvciBzdGFydCBpbiBzdHJpZGUoZnJvbTogMCwgdG86IG4sIGJ5OiBsZW4pIHsKICAgICAgICAgICAgICAgIGZvciBqIGluIDAuLjxoYWxmIHsKICAgICAgICAgICAgICAgICAgICBsZXQgdCA9IGogKiBzdGVwCiAgICAgICAgICAgICAgICAgICAgbGV0IHdyID0gRmxvYXQoY29zKDIgKiBEb3VibGUucGkgKiBEb3VibGUodCkgLyBEb3VibGUobikpKQogICAgICAgICAgICAgICAgICAgIGxldCB3aSA9IEZsb2F0KC1zaW4oMiAqIERvdWJsZS5waSAqIERvdWJsZSh0KSAvIERvdWJsZShuKSkpCiAgICAgICAgICAgICAgICAgICAgbGV0IGEgPSBzdGFydCArIGoKICAgICAgICAgICAgICAgICAgICBsZXQgYiA9IGEgKyBoYWxmCiAgICAgICAgICAgICAgICAgICAgbGV0IHRyID0gcmVbYl0gKiB3ciAtIGltW2JdICogd2kKICAgICAgICAgICAgICAgICAgICBsZXQgdGkgPSByZVtiXSAqIHdpICsgaW1bYl0gKiB3cgogICAgICAgICAgICAgICAgICAgIHJlW2JdID0gcmVbYV0gLSB0cgogICAgICAgICAgICAgICAgICAgIGltW2JdID0gaW1bYV0gLSB0aQogICAgICAgICAgICAgICAgICAgIHJlW2FdICs9IHRyCiAgICAgICAgICAgICAgICAgICAgaW1bYV0gKz0gdGkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBsZW4gPDw9IDEKICAgICAgICB9CiAgICAgICAgbGV0IHNjYWxlID0gU3BlY3RydW1BbmFseXplci5hbXBTY2FsZSAvIEZsb2F0KG4pCiAgICAgICAgZm9yIGsgaW4gMC4uPFNwZWN0cnVtQW5hbHl6ZXIuYmFuZHMgewogICAgICAgICAgICB2YXIgcG93ZXI6IEZsb2F0ID0gMAogICAgICAgICAgICBmb3IgYmluIGluIGJhbmRTdGFydFtrXS4uLmJhbmRFbmRba10gewogICAgICAgICAgICAgICAgcG93ZXIgKz0gcmVbYmluXSAqIHJlW2Jpbl0gKyBpbVtiaW5dICogaW1bYmluXQogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBhbXAgPSBzcXJ0KHBvd2VyKSAqIHNjYWxlCiAgICAgICAgICAgIGxldCBkYiA9IDIwICogbG9nMTAoYW1wICsgMWUtNykKICAgICAgICAgICAgbGV0IHRhcmdldCA9IG1pbigxLCBtYXgoMCwgKGRiIC0gU3BlY3RydW1BbmFseXplci5mbG9vckRiKSAvIC1TcGVjdHJ1bUFuYWx5emVyLmZsb29yRGIpKQogICAgICAgICAgICBsZXQgY3VyID0gbGV2ZWxzW2tdCiAgICAgICAgICAgIGxldmVsc1trXSA9IHRhcmdldCA+IGN1ciA/IGN1ciArICh0YXJnZXQgLSBjdXIpICogMC42MCA6IGN1ciAqIDAuODYgKyB0YXJnZXQgKiAwLjE0CiAgICAgICAgfQogICAgfQp9CgovLy8g5Zub56uv57uf5LiA55qE6aKR6LCx6YWN6Imy77ya6JOd57Sr5p+x6LqrICM2QzVDRTcgLyDmn7HpobbntKsgI0E4NTVGNyAvIOa3oem7keWzsOWAvOWwlue6vyAjNjYyMjIyMjLvvIwKLy8vIOW6leiJsuebtOaOpeWPluW9k+WJjeearuiCpOmFjee9rueahCBiYWNrZ3JvdW5k77yM6ZqP5o2i6IKk5a6e5pe26IGU5Yqo77yM57ud5LiN5L2/55So6buR6Imy44CCCnB1YmxpYyBlbnVtIFNwZWN0cnVtQ29sb3JzIHsKICAgIHB1YmxpYyBzdGF0aWMgbGV0IGJhcjogVUludDMyID0gMHg2QzVDRTcKICAgIHB1YmxpYyBzdGF0aWMgbGV0IHRvcDogVUludDMyID0gMHhBODU1RjcKICAgIHB1YmxpYyBzdGF0aWMgbGV0IHBlYWs6IFVJbnQzMiA9IDB4NjYyMjIyMjIKICAgIHB1YmxpYyBzdGF0aWMgbGV0IGxpbmU6IFVJbnQzMiA9IDB4OTk2QzVDRTcKCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgYmFja2dyb3VuZChfIHNraW46IFNraW5QYWxldHRlKSAtPiBVSW50MzIgewogICAgICAgIHNraW4uYmFja2dyb3VuZAogICAgfQoKICAgIC8vLyDlhajlsYDnu5/kuIDlupXoibLvvJrkuI7ljZXlhYPmoLwv5Y2h54mH5L2/55So5ZCM5LiA6K6+572u77yI6Ieq5a6a5LmJ5Zu+54mH6IOM5pmv5pe25Li65Y2K6YCP5piO5rWF6Imy56Oo56CC77yJ44CCCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgc3VyZmFjZShfIHNraW46IFNraW5QYWxldHRlLCBoYXNCYWNrZ3JvdW5kSW1hZ2U6IEJvb2wpIC0+IFVJbnQzMiB7CiAgICAgICAgaGFzQmFja2dyb3VuZEltYWdlID8gKHNraW4uYmFja2dyb3VuZCB8ICgweEUyIDw8IDI0KSkgOiBza2luLmJhY2tncm91bmQKICAgIH0KfQo=
+import Foundation
+
+/// 40 段对数频段实时频谱：Hann 窗 + 基 2 FFT，输入为实际播放输出的单声道 PCM。
+/// 暂停或无真实 PCM 时 level 归零，不使用示意波形。
+public final class SpectrumAnalyzer {
+    public static let bands = 40
+    private static let minFreq: Float = 40
+    private static let maxFreq: Float = 16000
+    private static let floorDb: Float = -60
+    private static let ampScale: Float = 3.266
+
+    private let blockSize: Int
+    private let sampleRate: Float
+    private let window: [Float]
+    private let bandStart: [Int]
+    private let bandEnd: [Int]
+    private var acc: [Float]
+    private var accPos = 0
+    private var levels: [Float]
+
+    public init(sampleRate: Int, blockSize: Int = 1024) {
+        self.sampleRate = Float(max(8000, sampleRate))
+        var n = 64
+        while n < blockSize { n <<= 1 }
+        self.blockSize = n
+        var hann = [Float](repeating: 0, count: n)
+        let denom = Float(n - 1)
+        for i in 0..<n {
+            let phase = 2 * Float.pi * Float(i) / denom
+            hann[i] = 0.5 - 0.5 * cos(phase)
+        }
+        self.window = hann
+        self.acc = Array(repeating: 0, count: n)
+        self.levels = Array(repeating: 0, count: SpectrumAnalyzer.bands)
+        var starts = [Int](repeating: 1, count: SpectrumAnalyzer.bands)
+        var ends = [Int](repeating: 1, count: SpectrumAnalyzer.bands)
+        let lo = SpectrumAnalyzer.minFreq
+        let hi = min(SpectrumAnalyzer.maxFreq, self.sampleRate * 0.45)
+        for k in 0..<SpectrumAnalyzer.bands {
+            let f0 = lo * powf(hi / lo, Float(k) / Float(SpectrumAnalyzer.bands))
+            let f1 = lo * powf(hi / lo, Float(k + 1) / Float(SpectrumAnalyzer.bands))
+            let b0 = max(1, Int(ceil(f0 * Float(n) / self.sampleRate)))
+            let b1 = min(n / 2, max(b0, Int(floor(f1 * Float(n) / self.sampleRate))))
+            starts[k] = min(b0, n / 2)
+            ends[k] = b1
+        }
+        self.bandStart = starts
+        self.bandEnd = ends
+    }
+
+    public func reset() {
+        acc = Array(repeating: 0, count: blockSize)
+        levels = Array(repeating: 0, count: SpectrumAnalyzer.bands)
+        accPos = 0
+    }
+
+    @discardableResult
+    public func feed(_ mono: [Float]) -> Bool {
+        var produced = false
+        var i = 0
+        while i < mono.count {
+            let n = min(mono.count - i, blockSize - accPos)
+            for j in 0..<n { acc[accPos + j] = mono[i + j] }
+            accPos += n
+            i += n
+            if accPos == blockSize {
+                analyze()
+                accPos = 0
+                produced = true
+            }
+        }
+        return produced
+    }
+
+    public func bands() -> [Float] { levels }
+
+    private func analyze() {
+        let n = blockSize
+        var re = [Float](repeating: 0, count: n)
+        var im = [Float](repeating: 0, count: n)
+        for i in 0..<n {
+            var r = 0
+            var v = i
+            for _ in 0..<(Int(log2(Double(n)))) {
+                r = (r << 1) | (v & 1)
+                v >>= 1
+            }
+            re[r] = acc[i] * window[i]
+        }
+        var len = 2
+        while len <= n {
+            let half = len >> 1
+            let step = n / len
+            for start in stride(from: 0, to: n, by: len) {
+                for j in 0..<half {
+                    let t = j * step
+                    let wr = Float(cos(2 * Double.pi * Double(t) / Double(n)))
+                    let wi = Float(-sin(2 * Double.pi * Double(t) / Double(n)))
+                    let a = start + j
+                    let b = a + half
+                    let tr = re[b] * wr - im[b] * wi
+                    let ti = re[b] * wi + im[b] * wr
+                    re[b] = re[a] - tr
+                    im[b] = im[a] - ti
+                    re[a] += tr
+                    im[a] += ti
+                }
+            }
+            len <<= 1
+        }
+        let scale = SpectrumAnalyzer.ampScale / Float(n)
+        for k in 0..<SpectrumAnalyzer.bands {
+            var power: Float = 0
+            for bin in bandStart[k]...bandEnd[k] {
+                power += re[bin] * re[bin] + im[bin] * im[bin]
+            }
+            let amp = sqrt(power) * scale
+            let db = 20 * log10(amp + 1e-7)
+            let target = min(1, max(0, (db - SpectrumAnalyzer.floorDb) / -SpectrumAnalyzer.floorDb))
+            let cur = levels[k]
+            levels[k] = target > cur ? cur + (target - cur) * 0.60 : cur * 0.86 + target * 0.14
+        }
+    }
+}
+
+/// 四端统一的频谱配色：蓝紫柱身 #6C5CE7 / 柱顶紫 #A855F7 / 淡黑峰值尖线 #66222222，
+/// 底色直接取当前皮肤配置的 background，随换肤实时联动，绝不使用黑色。
+public enum SpectrumColors {
+    public static let bar: UInt32 = 0x6C5CE7
+    public static let top: UInt32 = 0xA855F7
+    public static let peak: UInt32 = 0x66222222
+    public static let line: UInt32 = 0x996C5CE7
+
+    public static func background(_ skin: SkinPalette) -> UInt32 {
+        skin.background
+    }
+
+    /// 全局统一底色：与单元格/卡片使用同一设置（自定义图片背景时为半透明浅色磨砂）。
+    public static func surface(_ skin: SkinPalette, hasBackgroundImage: Bool) -> UInt32 {
+        hasBackgroundImage ? (skin.background | (0xE2 << 24)) : skin.background
+    }
+}
