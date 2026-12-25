@@ -64,7 +64,7 @@
 				A25A9B7478334910ECE96921 /* Assets.xcassets */,
 				7A03199B12C5A63CDC8331F1 /* qianqianquege.flac */,
 			);
-			path = iOS;
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		EAFABDF605106F7836C7AF88 /* Shared */ = {

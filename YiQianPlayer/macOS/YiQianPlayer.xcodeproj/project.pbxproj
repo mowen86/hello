@@ -64,7 +64,7 @@
 				2E1AF8BC18ECCA27DA3A7417 /* Assets.xcassets */,
 				DCEC7AC327B2F9403BC8CA68 /* qianqianquege.flac */,
 			);
-			path = macOS;
+			name = macOS;
 			sourceTree = "<group>";
 		};
 		B06979E8296BF4037D26EB5B /* Shared */ = {

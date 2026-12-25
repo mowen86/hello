@@ -90,7 +90,7 @@ jobs:
               SIGN_ARGS+=(DEVELOPMENT_TEAM="$IOS_TEAM_ID")
             fi
             xcodebuild -project "$PROJ" -scheme YiQianPlayer -configuration Release \
-              -sdk generic/platform=iOS -archivePath build_ios/YiQianPlayer.xcarchive \
+              -sdk iphoneos -archivePath build_ios/YiQianPlayer.xcarchive \
               "${SIGN_ARGS[@]}" archive 2>&1 | tee build_ios/archive.log
             cat > build_ios/ExportOptions.plist <<EOF
           <?xml version="1.0" encoding="UTF-8"?>
@@ -104,14 +104,9 @@ jobs:
           </dict></plist>
           EOF
           else
-            if ! xcodebuild -project "$PROJ" -scheme YiQianPlayer -configuration Release \
-              -sdk generic/platform=iOS -archivePath build_ios/YiQianPlayer.xcarchive \
-              CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO archive 2>&1 | tee build_ios/archive.log; then
-              echo "::warning::无签名 archive 失败，回退到 build -sdk iphoneos"
-              xcodebuild -project "$PROJ" -scheme YiQianPlayer -configuration Release \
-                -sdk iphoneos -derivedDataPath build_ios/derived \
-                CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO build 2>&1 | tee -a build_ios/archive.log
-            fi
+            xcodebuild -project "$PROJ" -scheme YiQianPlayer -configuration Release \
+              -sdk iphoneos -derivedDataPath build_ios/derived \
+              CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build_ios/archive.log
           fi
 
       - name: Export signed IPA

@@ -155,7 +155,6 @@ def pbxproj(platform: str, swift_files: list[str]) -> str:
 \t\t\tchildren = (
 {app_children}
 \t\t\t);
-\t\t\tpath = {platform};
 \t\t\tsourceTree = "<group>";
 \t\t}};
 \t\t{group_shared} /* Shared */ = {{
