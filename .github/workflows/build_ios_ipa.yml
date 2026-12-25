@@ -124,12 +124,10 @@ jobs:
         if: env.SIGNED != '1'
         run: |
           set -euo pipefail
-          APP=$(find build_ios/YiQianPlayer.xcarchive/Products/Applications -maxdepth 1 -name '*.app' 2>/dev/null | head -n 1)
-          if [ -z "$APP" ]; then
-            APP=$(find build_ios/derived/Build/Products -maxdepth 3 -name 'YiQianPlayer.app' 2>/dev/null | head -n 1)
-          fi
+          APP=$(find build_ios -type d -name 'YiQianPlayer.app' 2>/dev/null | head -n 1)
           if [ -z "$APP" ]; then
             echo "::error::未找到编译产物 .app，无法打包未签名 IPA"
+            echo "::error::build_ios 目录内容:" && find build_ios -maxdepth 4 2>/dev/null | head -n 40
             exit 1
           fi
           echo "Using app: $APP"
